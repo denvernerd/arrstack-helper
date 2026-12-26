@@ -9,10 +9,10 @@ An unofficial Android app for managing your self-hosted media stack from your ph
 **This app is closed source.** This repository has no code. It is the public home for bug reports, feature requests and the roadmap.
 
 <p>
-  <img src="screenshots/1-servers.png" width="200" alt="Server list with health status">
-  <img src="screenshots/2-activity.png" width="200" alt="Activity screen with download progress">
-  <img src="screenshots/4-seerr.png" width="200" alt="Seerr requests with approve and decline">
-  <img src="screenshots/5-sabnzbd.png" width="200" alt="SABnzbd queue">
+  <img src="screenshots/2-servers.png" width="200" alt="Server list with health status">
+  <img src="screenshots/3-activity.png" width="200" alt="Activity screen with download progress">
+  <img src="screenshots/5-seerr.png" width="200" alt="Seerr requests with approve and decline">
+  <img src="screenshots/6-sabnzbd.png" width="200" alt="SABnzbd queue">
 </p>
 
 ## Works with
