@@ -1,0 +1,38 @@
+name: Bug report
+description: Something is broken or behaves oddly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. Remove API keys, passwords, addresses and names before posting."
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service
+      options: [Sonarr, Radarr, Prowlarr, SABnzbd, qBittorrent, Seerr, Bazarr, Maintainerr, Emby, Jellyfin, Plex, The app itself]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: App version, service version, phone and Android version
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before posting
+      options:
+        - label: I removed keys, passwords and addresses from text and screenshots
+          required: true
