@@ -1,4 +1,4 @@
-# ArrStack Mgr
+# ArrStack Helper
 
 An unofficial Android app for managing your self-hosted media stack from your phone or tablet.
 
@@ -56,4 +56,4 @@ The closed test on Google Play is **opening soon**. Google requires at least 12 
 
 ---
 
-ArrStack Mgr is not affiliated with or endorsed by the projects it connects to. All product names and logos are trademarks of their respective owners. Plex, the Plex Play logo and Plex Media Server are trademarks of Plex and used under a license.
+ArrStack Helper is not affiliated with or endorsed by the projects it connects to. All product names and logos are trademarks of their respective owners. Plex, the Plex Play logo and Plex Media Server are trademarks of Plex and used under a license.
